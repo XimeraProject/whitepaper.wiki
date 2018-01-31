@@ -23,6 +23,10 @@ for the context)
 
 Displayed graphics should include a link for a user to access the source used to create the graphics, including any data files.  Such links will facilitate copying of the graphic as well as allow users to "look under the hood" and learn how to play with such things themselves.
 
-The licensing of the image be accessible.
+What's the best way to automatic such links?  Provide some markup that automatically creates links to a page that lists the metadata?  If include a file from an external repository, get metadata from that repository?  Should link to a separate page or reveal/insert into the page?
 
-## 
+Include in metadata the licensing of the graphics file.
+
+## Reusing graphics files
+
+If wish to create graphics files to be used multiple times, recommendation is to create a separate repository with the graphics file.  Ideally, the repository should include some kind of versioning so that an author can modify the graphics file without worrying about breaking current pages that link to it.
