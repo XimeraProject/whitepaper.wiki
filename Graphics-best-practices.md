@@ -30,3 +30,10 @@ Include in metadata the licensing of the graphics file.
 ## Reusing graphics files
 
 If wish to create graphics files to be used multiple times, recommendation is to create a separate repository with the graphics file.  Ideally, the repository should include some kind of versioning so that an author can modify the graphics file without worrying about breaking current pages that link to it.
+
+## Creating user libraries for creating graphics file
+
+It'd be nice to have some idea of the best practices for creating libraries which can be used to create graphics files.  For example, the libraries we wish to create to mathematical plots using three.js.  What's the best way to publish/access these.
+ * Address Javascript security issues
+ * Cache library so that graphics still work if library site goes away
+ * Versioning
