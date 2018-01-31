@@ -1,3 +1,4 @@
 # Best practices discussion
 
-[[Graphics best practices|Graphics-best-practices]]
+* [[Graphics best practices]]
+* [[Organizing content]]
